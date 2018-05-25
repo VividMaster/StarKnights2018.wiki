@@ -1,0 +1,1 @@
+(c)Vivid Software 2018 - All Code and Media are not for re-use by anyone or company, without express written consent.
